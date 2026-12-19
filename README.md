@@ -2,7 +2,7 @@
 
 **Líder de Soluções em Inteligência Artificial na Softwell Solutions**
 
-Transformo problemas de negócio em produtos com IA, da ideia e do preço até a produção.
+Transformo problemas de negócio em soluções de IA que funcionam no dia a dia.
 
 ## O que eu faço
 
@@ -18,7 +18,7 @@ Transformo problemas de negócio em produtos com IA, da ideia e do preço até a
 
 **Líder de Soluções em Inteligência Artificial** · out. 2026 até o momento
 
-- Conduzo soluções de IA da idealização e precificação até a implantação e evolução.
+- Conduzo soluções de IA de ponta a ponta, do entendimento do problema à evolução em produção.
 - Acompanho as iniciativas com indicadores de sucesso, viabilidade e custo.
 
 **Analista de Sistemas Júnior** · out. 2025 a set. 2026
